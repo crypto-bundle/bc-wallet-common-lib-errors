@@ -1,5 +1,9 @@
 # Change Log
 
+## [v0.0.12] - 21.12.2026
+### Changed
+* Bumped `bc-wallet-common-lib-tinyerrors` from `v0.0.6` to `v0.0.7`
+
 ## [v0.0.11] - 25.09.2026
 ### Changed
 * Upgraded minimum Go version from 1.23 to 1.27
