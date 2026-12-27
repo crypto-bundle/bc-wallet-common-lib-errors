@@ -130,15 +130,6 @@ linters:
         linters:
          - lll
   settings:
-    gci:
-      sections:
-        - standard
-        - alias
-        - localmodule
-        - default
-        - prefix(github.com/crypto-bundle/)
-        - dot
-        - blank
     revive:
       rules:
         - name: unexported-return
