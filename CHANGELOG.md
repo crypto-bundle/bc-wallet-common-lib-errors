@@ -1,5 +1,9 @@
 # Change Log
 
+## [Unreleased]
+### Changed
+* Migrated the linting configuration to golangci-lint v2
+
 ## [v0.0.12] - 21.12.2026
 ### Changed
 * Bumped `bc-wallet-common-lib-tinyerrors` from `v0.0.6` to `v0.0.7`
